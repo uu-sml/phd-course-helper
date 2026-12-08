@@ -540,6 +540,29 @@
       "when": "December 2026 - March 2027",
       "where": "Uppsala University (on campus at Ångström)",
       "contact": "Calkin Suero Montero. Register <a href=\"https://doit.medfarm.uu.se/bin/kurt3/kurt/8916423\" target=\"_blank\">here</a> by 11 December 2026. Max. 15 participants."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "credits": "8.0",
+      "title": "Generative Models for Synthetic Data: Privacy, Fairness and Utility [8.0 credits]",
+      "url": "https://fahimsikder.com/courses/generative-synthetic-data/",
+      "description": "How to train generative models for synthetic data and evaluate the result for utility, privacy and fairness, covering VAEs, GANs, diffusion and transformer-based models, differential privacy and privacy attacks, and bias in synthetic data. Includes hands-on labs and an individual project on data from your own research field.",
+      "where": "Linköping University (on campus, or online/hybrid for participants from outside Linköping)",
+      "contact": "Md Fahim Sikder (md.fahim.sikder@liu.se). E-mail to register by 31 December 2026."
+    },
+    {
+      "year": 2027,
+      "semester": "Fall",
+      "code": "",
+      "credits": "6.0",
+      "title": "Resource-Efficient Machine Learning: Compressing Data and Models [6 + 3 credits]",
+      "url": "https://www.ida.liu.se/edu/grad/course/862/",
+      "description": "Techniques for reducing the data, compute and energy cost of machine learning: subset selection, coresets and data distillation on the data side, and knowledge distillation, pruning, quantization and low-rank adaptation on the model side. Also covers how to measure these costs and when efficiency gains translate into real-world savings.",
+      "when": "Fall 2027",
+      "where": "Linköping University (online/hybrid or block format possible if there are enough external participants)",
+      "contact": "Sebastian Mair (sebastian.mair@liu.se). E-mail to register."
     }
   ]
 }
