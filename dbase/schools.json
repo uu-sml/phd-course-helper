@@ -189,6 +189,28 @@
       "when": "April 2027",
       "where": "University of Cambridge, UK",
       "contact": "team@bumblekite.com. Register via the school link. Applications open 10 December 2026."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "EECI International Graduate School on Control (IGSC) 2027",
+      "url": "https://www.eeci-igsc.eu/",
+      "description": "Rather than one school, a catalogue of independent one-week modules on systems and control, each held at a different partner university and taught by invited experts. You pick and attend the modules that interest you. Topics in 2027 include the scenario approach, hybrid control systems, data-driven modelling in dynamic networks, Koopman operator theory, and control meets machine learning.",
+      "when": "February - July 2027",
+      "where": "Partner universities across Europe (including KTH, Stockholm)",
+      "contact": "admin-eeci@centralesupelec.fr. Register <a href=\"https://www.eeci-igsc.eu/auth/signup\" target=\"_blank\">here</a>, separately for each module, by the Wednesday before it starts. Each module is worth up to 3 ECTS credits."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "MOSAIC27",
+      "title": "MOSAIC 2027 Winter School on Modeling, Simulation and Inference in Complex Biological Dynamics",
+      "url": "https://mosaic27.sciencesconf.org/",
+      "description": "Winter school on the mathematical and numerical tools used to understand biological dynamics from data, combining mini-courses, research talks and practical sessions. Topics include PDEs and their numerical solution, physics-informed machine learning, shape analysis, and biological data analysis.",
+      "when": "February 2027",
+      "where": "Roscoff Marine Station, France",
+      "contact": "Benjamin Charlier, Jean Feydy, Joan Glaunès and Barbara Gris (mosaic27@sciencesconf.org). Register <a href=\"https://mosaic27.sciencesconf.org/registration\" target=\"_blank\">here</a> by 15 December 2026. Places are limited."
     }
   ]
 }
