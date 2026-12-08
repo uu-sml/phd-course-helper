@@ -119,7 +119,7 @@
                     return acc;
                 }, {});
 
-                container.innerHTML = Object.keys(groups).map(semesterKey => `
+                container.innerHTML = renderLinks(data.guides || []) + Object.keys(groups).map(semesterKey => `
                     <section class="semester-section">
                         <div class="semester-title">${semesterKey}</div>
                         ${groups[semesterKey].map(i => `

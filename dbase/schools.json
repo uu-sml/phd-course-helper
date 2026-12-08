@@ -3,6 +3,14 @@
     "lastUpdated": "September 2026",
     "contactEmail": "david.vavinggren@it.uu.se"
   },
+  "guides": [
+    {
+      "group": "School guides",
+      "title": "Awesome MLSS",
+      "url": "https://awesome-mlss.com/?sub=ML,CV,CG,NLP,RO,SP,DM,AP,KR,HCI,GENAI,HW,AI4GAMES,COGSCI,THEORY,BIO,LOG,NEURO,EML,RL,HEALTH,ML4SCIENCE,RAI,QUANTUM,RECSYS,ECONAI,DS",
+      "description": "Community-maintained list of machine learning summer schools worldwide, with application deadlines and topic filters."
+    }
+  ],
   "schools": [
     {
       "year": 2026,
@@ -126,6 +134,61 @@
       "when": "July 5-30, 2027",
       "where": "University of Colorado Boulder, Colorado, USA",
       "contact": "boulder.organizers@yale.edu. Apply <a href=\"https://cuboulder.qualtrics.com/jfe/form/SV_5amXkXulZ8sF3Xo\" target=\"_blank\">here</a> by 15 January 2027."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "Northern Lights Deep Learning (NLDL) Winter School 2027",
+      "url": "https://www.nldl.org/program/winter-school",
+      "description": "Five-day deep learning winter school held alongside the NLDL conference, with tutorials, keynotes and practical sessions. Topics for 2027 include agentic AI and AI-assisted research, trustworthy AI, and evaluating large language models.",
+      "when": "January 2027",
+      "where": "UiT The Arctic University of Norway, Tromsø",
+      "contact": "puneet.sharma@uit.no. Register <a href=\"https://www.nldl.org/attend/registration\" target=\"_blank\">here</a>. Worth 2.5 ECTS credits."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "ACM Europe Winter School on Social Robotics, AI and Multimedia (SoRAIM 2027)",
+      "url": "https://project.inria.fr/soraim/",
+      "description": "Winter school on socially intelligent systems, bringing together computer vision, speech processing and human-robot interaction through expert-led courses and hands-on sessions.",
+      "when": "February 2027",
+      "where": "Autrans, France (near Grenoble)",
+      "contact": "Register <a href=\"https://project.inria.fr/soraim/registration-info/\" target=\"_blank\">here</a>. Applications are handled on a rolling basis, so apply early."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "GeMAIHc 2027 – International School on Generative & Multimodal AI for Healthcare",
+      "url": "https://gemaihc.irdta.eu/2027/",
+      "description": "School on generative and multimodal AI for biomedical research, clinical decision-making and healthcare delivery, with parallel courses, a research symposium and a team hackathon.",
+      "when": "February 2027",
+      "where": "Milan, Italy",
+      "contact": "david@irdta.eu. Register <a href=\"https://gemaihc.irdta.eu/2027/registration/\" target=\"_blank\">here</a> by 28 January 2027."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "Generative Modeling Spring School (GeMSS) 2027",
+      "url": "https://gemss.ai/2027/",
+      "description": "Spring school dedicated to deep generative models, covering latent variable models, diffusion and flow-based models and autoregressive models, with foundational lectures followed by invited research talks.",
+      "when": "April 2027",
+      "where": "Universidad Carlos III de Madrid, Spain",
+      "contact": "Register via the school link. Application deadline not yet announced."
+    },
+    {
+      "year": 2027,
+      "semester": "Spring",
+      "code": "",
+      "title": "Bumblekite 2027 – Machine Learning Spring School in Health, Care and Biosciences",
+      "url": "https://www.bumblekite.com/bumblekite-27",
+      "description": "Spring school on real-world machine learning applications in health, care and biosciences, with lectures, tutorials and a social programme.",
+      "when": "April 2027",
+      "where": "University of Cambridge, UK",
+      "contact": "team@bumblekite.com. Register via the school link. Applications open 10 December 2026."
     }
   ]
 }
