@@ -27,6 +27,17 @@
     },
     {
       "year": 2027,
+      "semester": "Spring",
+      "code": "FEL3751",
+      "title": "Scientific Machine Learning for Modeling and Control of Dynamical Systems [7.5 credits]",
+      "url": "https://www.kth.se/student/kurser/kurs/FEL3751?l=en",
+      "description": "Introduction to scientific machine learning, which combines machine learning with physical laws and models, applied to dynamical systems: learning system dynamics, stability analysis, learning-based observers, learned MPC, neural-network controllers, operator learning, and Gaussian processes. Project-based, with group deliverables.",
+      "when": "January–March 2027 (period 3)",
+      "where": "KTH",
+      "contact": "Matthieu Raphael Barreau (barreau@kth.se). Register <a href=\"https://forms.gle/QXegLuhNBcf5suy56\" target=\"_blank\">here</a> by 18 December 2026. The form says the course is open to KTH participants only but this can be ignored."
+    },
+    {
+      "year": 2027,
       "semester": "Winter",
       "code": "FEO3350",
       "title": "Information Theory for Statistics and Learning [12.0 credits]",
