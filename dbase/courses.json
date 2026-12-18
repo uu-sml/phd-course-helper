@@ -38,6 +38,16 @@
     },
     {
       "year": 2027,
+      "semester": "Spring",
+      "title": "Introduction to Social Cybersecurity [3 + 2 credits]",
+      "url": "https://uuinfolab.github.io/courses/cybersec_phd_2027",
+      "description": "Interdisciplinary introduction to social cybersecurity research: threats and types of information operations, computational methods for detecting them, threat assessment, the role of AI, and interventions with their effectiveness and ethical issues. Mixes lectures, discussion of papers read in advance, and hands-on activities.",
+      "when": "2–4 February 2027",
+      "where": "Uppsala University (Ångström)",
+      "contact": "Matteo Magnani (matteo.magnani@it.uu.se). Register <a href=\"https://doit.medfarm.uu.se/bin/kurt3/kurt/8917164\" target=\"_blank\">here</a> by 10 January 2027. Places are limited and PhD students get priority."
+    },
+    {
+      "year": 2027,
       "semester": "Winter",
       "code": "FEO3350",
       "title": "Information Theory for Statistics and Learning [12.0 credits]",
